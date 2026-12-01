@@ -1,5 +1,10 @@
 [
   {
+    "slug": "hardware-connection", "file": "docs/HARDWARE-CONNECTION.md", "label": "硬件连接与快速开始", "navLabel": "硬件连接",
+    "summary": "从拿到设备到采集第一帧：接线方式、驱动安装、指示灯含义、常见问题排查、错误码速查。",
+    "forAi": false, "area": "guides", "group": "guides"
+  },
+  {
     "slug": "glove", "file": "docs/GLOVE.md", "label": "手套分包协议与数据", "navLabel": "手套分包协议",
     "summary": "一只手一个串口，130+146字节分包配对、显式左右手线序，以及整包设备的迁移方式。",
     "forAi": false, "area": "guides", "group": "guides"
